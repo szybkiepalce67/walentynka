@@ -1,0 +1,22 @@
+.buttons button {
+  padding: 10px 30px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.yes {
+  background-color: #ff4d6d;
+  color: white;
+}
+
+.maybe {
+  background-color: #f8b0c3;
+  color: white;
+}
